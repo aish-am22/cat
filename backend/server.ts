@@ -1168,7 +1168,8 @@ app.post('/api/email-report', async (req: express.Request, res: express.Response
         }
 
         const mailOptions = {
-            from: '"Cookie Care" <noreply@cookiecare.com>',
+            from: '"Cookie Care" <swarnaishwarya17@gmail.com>',
+             replyTo: email,
             to: email,
             subject: `Your Website Compliance Report for ${websiteName}`,
             html: emailHtml,
